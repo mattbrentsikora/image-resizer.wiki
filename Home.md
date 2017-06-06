@@ -1,0 +1,2 @@
+# Image Resizer
+This product is used to rapidly change the dimensions or format of images in directories including clipping images. For example, if you have a directory of photos that you would like to resize to a smaller version, this program can do it rapidly and easily.
